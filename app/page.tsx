@@ -111,7 +111,8 @@ export default function NirapodNatoreApp() {
         {activeTab === "risk" && (
           <div className="bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-xl">
             <h2 className="text-lg font-semibold text-rose-400 mb-1">AI-ভিত্তিক ঝুঁকি নির্ণয় (Risk Assessment)</h2>
-            <p className="text-xs text-slate-400 mb-5">Sadika Sultana (2026)-এর গবেষণালব্ধ ফ্যাক্টরগুলোর ভিত্তিতে ঝুঁকির মাত্রা যাচাই করুন:</p>
+            <p className="text-xs text-slate-400 mb- 5">Sadika Sultana (2026)-এর গবেষণালব্ধ ফ্যাক্টরগুলোর ভিত্তিতে ঝুঁকির মাত্রা যাচাই করুন:</p>
+             <p className="text-xs font-semibold text-rose-400 mb- 5">System Architecture & AI Development: Istiak (Dept. of ICE)</p>
             <form onSubmit={handleRiskCheck} className="space-y-4">
               <div>
                 <label className="block text-sm mb-1">ভুক্তভোগীর বয়স (Age):</label>
