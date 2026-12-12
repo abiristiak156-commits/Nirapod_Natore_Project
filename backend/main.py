@@ -85,3 +85,6 @@ def seal_evidence(data: EvidenceInput):
         "sha256_hash": evidence_hash,
         "note": "এই ডিজিটাল হ্যাশ প্রমাণ করে যে তথ্যটি পরবর্তীতে পরিবর্তন করা হয়নি।"
     }
+    @app.get("/")
+def health_check():
+    return {"status": "ok"}
