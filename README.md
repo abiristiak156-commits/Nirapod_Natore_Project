@@ -1,3 +1,4 @@
+
 ⚖️ Nirapod Natore (নিরাপদ নাটোর) — AI Legal Aid & Risk Assessment System
 
 
@@ -84,4 +85,3 @@ bash
 cd frontend
 npm install
 npm run dev
-Use code with caution.
